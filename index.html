@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foo Ming Sheng | Game Designer</title>
+  <meta name="description" content="Foo Ming Sheng: game designer and technical designer. Gameplay systems, level design and rapid prototyping in Unity, Unreal and C++.">
+  <meta property="og:title" content="Foo Ming Sheng | Game Designer">
+  <meta property="og:description" content="Gameplay systems, level design and rapid prototyping in Unity, Unreal and C++.">
+  <meta name="theme-color" content="#0d1020">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23ffd166'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="world" aria-hidden="true"></canvas>
+
+  <header class="hud">
+    <a class="logo" href="#start" aria-label="Back to top"><span class="logo-dot"></span>Foo Ming Sheng</a>
+    <nav aria-label="Sections">
+      <a href="#start" data-nav="start"><span>01</span>Start</a>
+      <a href="#projects" data-nav="projects"><span>02</span>Projects</a>
+      <a href="#about" data-nav="about"><span>03</span>About</a>
+      <a href="#contact" data-nav="contact"><span>04</span>Contact</a>
+    </nav>
+    <div class="hud-right">
+      <span class="score" id="score" title="Score"><span id="score-text"></span></span>
+      <button id="world-toggle" class="toggle" title="Pause the background game" aria-pressed="false"><b>&#10074;&#10074;</b> Pause</button>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+  </header>
+
+  <main>
+    <!-- 01 START -->
+    <section id="start" class="hero wrap">
+      <p class="eyebrow" data-clear>Player 1 &middot; Game Designer</p>
+      <h1 data-solid>Foo Ming Sheng</h1>
+      <p class="tagline" data-clear>I grew up on games. Now I want to make the ones someone else <em>grows up on.</em></p>
+      <div data-clear class="hero-copy">
+        <p class="lede">Game designer with a programmer&rsquo;s toolkit. I design gameplay systems and levels, then prototype them in Unity, Unreal and C++ so the team can play an idea before committing to it. Trained in Computer Science and game development at SIT&ndash;DigiPen, and currently a <strong>Game Planner intern at Koei Tecmo</strong>.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See my games</a>
+          <a class="btn" href="assets/FooMingSheng_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+      <p class="hint" id="hint" data-clear><span class="key">Click</span> empty space to drop a ball. Grab the coins, then try the bonus board at the bottom.</p>
+    </section>
+
+    <!-- 02 PROJECTS -->
+    <section id="projects" class="wrap">
+      <header class="section-head" data-clear>
+        <span class="lvl">Level 02</span>
+        <h2>Projects</h2>
+        <p>Jams, team projects and research. What I designed, what I built, and how it shipped.</p>
+      </header>
+      <div id="project-list" class="projects"></div>
+    </section>
+
+    <!-- 03 ABOUT -->
+    <section id="about" class="wrap">
+      <header class="section-head" data-clear>
+        <span class="lvl">Level 03</span>
+        <h2>About</h2>
+        <p>Games have been part of my life since I was seven. Somewhere along the way I stopped just playing them and started asking <em>why</em> they feel the way they do: what makes a fight satisfying, a world worth returning to, a loop hard to put down.</p>
+        <p>I started out in electrical engineering, where I learned to take systems apart and debug them (I still build my own keyboards and PCs for fun). Now I study Computer Science in Interactive Media &amp; Game Development at SIT&ndash;DigiPen, and bring that same curiosity to every team I work with.</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="panel" data-solid>
+          <h3>Experience</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">May 2026 &ndash; Apr 2027</span>
+              <h4>Koei Tecmo</h4>
+              <p class="org">Game Planner Intern</p>
+              <p>Worked as a Game Planner (Game Designer), writing design specifications, analysing gameplay, and working closely with programmers and artists.</p>
+            </li>
+            <li class="minor">
+              <span class="when">Sep 2020 &ndash; Feb 2021</span>
+              <h4>T&Uuml;V S&Uuml;D Singapore</h4>
+              <p class="org">Engineering Intern</p>
+              <p>Calibrated and tested electronic systems under strict protocols. Debugged faults alongside engineers.</p>
+            </li>
+          </ol>
+          <h3>Education</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Aug 2023 &ndash; Apr 2027 (expected)</span>
+              <h4>BSc Computer Science, Interactive Media &amp; Game Development</h4>
+              <p class="org">Singapore Institute of Technology &ndash; DigiPen</p>
+              <p>Level design &amp; prototyping, AI for games (pathfinding, behavior trees), game systems design, game engine engineering.</p>
+            </li>
+            <li>
+              <span class="when">Apr 2018 &ndash; May 2021</span>
+              <h4>Diploma in Electrical Engineering</h4>
+              <p class="org">Ngee Ann Polytechnic</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="stack">
+          <div class="panel" data-solid>
+            <h3>Design</h3>
+            <ul class="chips">
+              <li>Gameplay &amp; systems design</li>
+              <li>Level design</li>
+              <li>Procedural generation</li>
+              <li>AI &amp; behavior design</li>
+              <li>Rapid prototyping</li>
+              <li>Playtesting &amp; balancing</li>
+            </ul>
+          </div>
+          <div class="panel" data-solid>
+            <h3>Tools</h3>
+            <ul class="chips mono">
+              <li>Unity / C#</li>
+              <li>Unreal Engine</li>
+              <li>C++ / C</li>
+              <li>Custom engines</li>
+              <li>ImGui</li>
+              <li>Git</li>
+            </ul>
+          </div>
+          <div class="panel" data-solid>
+            <h3>Languages</h3>
+            <p class="plain">English (fluent) &middot; Mandarin (working proficiency)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CONTACT -->
+    <section id="contact" class="wrap">
+      <div class="contact panel" data-solid>
+        <span class="lvl">Level 04 &middot; Final</span>
+        <h2>Get in touch.</h2>
+        <p>Open to game design and technical design roles. The fastest way to reach me is email.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:mingsheng.dev@gmail.com">mingsheng.dev@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/foo-ming-sheng/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/MungyMug" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://itch.io/profile/mungymug" target="_blank" rel="noopener">itch.io</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BONUS BOARD: Plinko scoring slots live at the bottom of this space -->
+    <div id="bonus" class="bonus wrap" aria-hidden="true"></div>
+  </main>
+
+  <footer class="wrap">
+    <p>&copy; <span id="year"></span> Foo Ming Sheng. The Plinko game behind this page is written in plain JavaScript, no libraries. <a href="https://github.com/MungyMug/foomingsheng" target="_blank" rel="noopener">View the source</a>.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="worlds/plinko.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
